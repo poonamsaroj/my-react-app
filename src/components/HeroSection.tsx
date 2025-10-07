@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowDown } from 'lucide-react';
-import type { SectionName, StylesType } from '../types/types';
+import type { StylesType } from '../types/types';
 
 interface HeroSectionProps {
   onViewWork: () => void;
